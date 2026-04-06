@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Lista de Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+<script type="module" src="lista.js"></script>
+<body>
+
+
+  <div class="container">
+    <h1>Lista de Tarefas</h1>
+
+    <div class="input-area">
+      <input type="text" id="taskInput" placeholder="Digite uma tarefa...">
+      <button onclick="addTask()">Adicionar</button>
+    </div>
+
+    <div class="sections">
+      <div class="section">
+        <h2>📋 Tarefas</h2>
+        <ul id="taskList"></ul>
+      </div>
+      <div class="chat-container">
+  <h2>🤖 Chat com Assistente</h2>
+
+  <div id="chatBox" class="chat-box"></div>
+
+  <div class="chat-input">
+    <input type="text" id="chatInput" placeholder="Pergunte algo...">
+    <button onclick="sendMessage()">Enviar</button>
+  </div>
+</div>
+
+      <div class="section urgent">
+        <h2>🚨 Urgentes</h2>
+        <ul id="urgentList"></ul>
+      </div>
+    </div>
+  </div>
+
+
+
+</body>
+</html>
